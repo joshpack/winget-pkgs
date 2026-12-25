@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.SpaceAnalyzer
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: pxd
+PublisherUrl: https://pxdtek.com
+PublisherSupportUrl: https://github.com/pxdtek/pxdSpaceAnalyzer/issues
+PackageName: pxd Space Analyzer
+PackageUrl: https://github.com/pxdtek/pxdSpaceAnalyzer
+License: Freeware
+ShortDescription: Shows what's filling a drive or a folder and cleans up the usual waste safely.
+Moniker: pxdspaceanalyzer
+Tags:
+- disk-space
+- treemap
+- cleanup
+- disk
+- storage
+ReleaseNotesUrl: https://github.com/pxdtek/pxdSpaceAnalyzer/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
