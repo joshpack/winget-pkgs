@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.UpdateFixer
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: pxd
+PublisherUrl: https://pxdtek.com
+PublisherSupportUrl: https://github.com/pxdtek/pxdUpdateFixer/issues
+PackageName: pxd Update Fixer
+PackageUrl: https://github.com/pxdtek/pxdUpdateFixer
+License: Freeware
+ShortDescription: Finds out why Windows Update fails and fixes it step by step.
+Moniker: pxdupdatefixer
+Tags:
+- windows-update
+- repair
+- update
+- troubleshooting
+- fix
+ReleaseNotesUrl: https://github.com/pxdtek/pxdUpdateFixer/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
