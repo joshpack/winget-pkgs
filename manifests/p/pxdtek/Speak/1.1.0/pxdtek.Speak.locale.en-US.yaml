@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.Speak
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: pxd
+PublisherUrl: https://pxdtek.com
+PublisherSupportUrl: https://github.com/pxdtek/pxdSpeak/issues
+PackageName: pxd Speak
+PackageUrl: https://github.com/pxdtek/pxdSpeak
+License: Freeware
+ShortDescription: Reads any text aloud in natural voices that run on the PC, with every word highlighted.
+Moniker: pxdspeak
+Tags:
+- text-to-speech
+- tts
+- reader
+- accessibility
+- voice
+ReleaseNotesUrl: https://github.com/pxdtek/pxdSpeak/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.Speak
+PackageVersion: 1.1.0
+InstallerLocale: en-US
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pxdSpeak\pxdSpeak.exe
+  PortableCommandAlias: pxdspeak
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.Runtime.10
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/pxdtek/pxdSpeak/releases/download/v1.1.0/pxdSpeak-1.1.0-win-x64.zip
+  InstallerSha256: 7E7CD24539E14C9AFC65430A6345073791A2CD11B9EC7CE31BC46FA0E535FBFB
+ManifestType: installer
+ManifestVersion: 1.28.0
