@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.Notepad
+PackageVersion: 1.21.0
+PackageLocale: en-US
+Publisher: pxd
+PublisherUrl: https://pxdtek.com
+PublisherSupportUrl: https://github.com/pxdtek/pxdNotepad/issues
+PackageName: pxd Notepad
+PackageUrl: https://github.com/pxdtek/pxdNotepad
+License: Freeware
+ShortDescription: Fast, tidy notes with instant search, folders, tags and pictures you can draw on.
+Moniker: pxdnotepad
+Tags:
+- notes
+- notepad
+- note-taking
+- editor
+- text
+ReleaseNotesUrl: https://github.com/pxdtek/pxdNotepad/releases/tag/v1.21.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

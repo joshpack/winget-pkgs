@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.Notepad
+PackageVersion: 1.21.0
+InstallerLocale: en-US
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pxdNotepad\pxdNotepad.exe
+  PortableCommandAlias: pxdnotepad
+- RelativeFilePath: pxdNotepad\pxd.exe
+  PortableCommandAlias: pxd
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/pxdtek/pxdNotepad/releases/download/v1.21.0/pxdNotepad-1.21.0-win-x64.zip
+  InstallerSha256: 21A25E69A58161F32B7B2B8F3E4FC0C9232F108D449ABE628D5B97D7EA53BA44
+ManifestType: installer
+ManifestVersion: 1.28.0
