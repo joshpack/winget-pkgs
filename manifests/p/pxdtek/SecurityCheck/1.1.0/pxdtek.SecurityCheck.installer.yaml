@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.SecurityCheck
+PackageVersion: 1.1.0
+InstallerLocale: en-US
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pxdSecurityCheck\pxdSecurityCheck.exe
+  PortableCommandAlias: pxdsecuritycheck
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.Runtime.10
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/pxdtek/pxdSecurityCheck/releases/download/v1.1.0/pxdSecurityCheck-1.1.0-win-x64.zip
+  InstallerSha256: BE3E6846DC814D8407411DCC35DAEE6095FAF73AECA419120D575E583FDA4B42
+ManifestType: installer
+ManifestVersion: 1.28.0

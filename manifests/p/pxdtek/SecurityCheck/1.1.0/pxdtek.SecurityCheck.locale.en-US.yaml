@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pxdtek.SecurityCheck
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: pxd
+PublisherUrl: https://pxdtek.com
+PublisherSupportUrl: https://github.com/pxdtek/pxdSecurityCheck/issues
+PackageName: pxd Security Check
+PackageUrl: https://github.com/pxdtek/pxdSecurityCheck
+License: Freeware
+ShortDescription: Checks how well a Windows PC is protected and explains what to fix.
+Moniker: pxdsecuritycheck
+Tags:
+- security
+- defender
+- firewall
+- bitlocker
+- audit
+ReleaseNotesUrl: https://github.com/pxdtek/pxdSecurityCheck/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
